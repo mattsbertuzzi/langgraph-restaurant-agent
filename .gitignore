@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Secrets
+server/.env
+server/google_sheet_credentials.json
+
+# Node
+client/node_modules/
+client/dist/
+client/.env
+client/.env.local
+
+# Social media content
+linkedin/
+
+# Misc
+**/.DS_Store
